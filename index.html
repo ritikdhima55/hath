@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+<nav class="bg-white  px-4 py-6  shadow-lg  flex items-center justify-between sticky top-0">
+        <h1 class="text-blue-400 text-4xl ml-5">Navbar</h1>
+    
+    <ul class=" hidden md:flex gap-6 mr-7">
+        <li><a href="#" class="text-red-500 text-3xl hover:text-red-300">Home</a></li>
+         <li><a href="#"  class="text-red-500 text-3xl hover:text-red-300">About</a></li>
+          <li><a href="#"  class="text-red-500 text-3xl hover:text-red-300">Project</a></li>
+           <li><a href="#"  class="text-red-500 text-3xl hover:text-red-300">Certificate</a></li>
+    </ul>
+    <button class="md:hidden text-blue-700 hover:scale-125 text-2xl" id="manu-btn">&#9776;</button>
+</nav>
+<div id="mobile" class="hidden md:hidden">
+     <ul class=" gap-6 mr-7 ml-14 duration-2000">
+        <li><a href="#" class="text-red-500 text-3xl hover:text-red-300 ">Home</a></li>
+         <li><a href="#"  class="text-red-500 text-3xl hover:text-red-300">About</a></li>
+          <li><a href="#"  class="text-red-500 text-3xl hover:text-red-300">Project</a></li>
+           <li><a href="#"  class="text-red-500 text-3xl hover:text-red-300">Certificate</a></li>
+    </ul>
+</div>
+<!--home section-->
+<section class=" py-12 px-6 gap-8 bg-gray-800 shadow-lg text-white flex md:flex-row flex-col flex-col-reverse items-center justify-center">
+    <div class="md:w-1/2 space-y-4">
+        <h2 class="text-4xl text-center">this is a heading</h2>
+        <p class="text-2xl text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. In quidem unde tempore accusantium culpa.</p>
+    </div>
+    <div class="md:w-1/2">
+        <img src="sy.jfif" alt="" class="h-100 w-1020">
+    </div>
+</section>
+<!--Store section-->
+<section class="px-6 py-12 bg-gray-800 mt-6">
+    <h1 class="text-4xl text-white  text-center mb-6">Store</h1>
+    <div class="grid grid-cols-1 md:grid-cols-3 sm:grid-cols-2 gap-8">
+        <div class="bg-gray-900 shadow-lg rounded-lg">
+        <img src="sy.jfif" alt="" class="w-full">
+        <h3 class="text-white text-center text-2xl pt-3">Project</h3>
+        <p class="text-2xl text-white text-center">this is a paragraph fgndjerc</p>
+    </div>
+        <div class="bg-gray-900 shadow-lg rounded-lg">
+        <img src="sy.jfif" alt="" class="w-full">
+        <h3 class="text-white text-center text-2xl pt-3">Project</h3>
+        <p class="text-2xl text-white text-center">this is a paragraph fgndjerc</p>
+    </div>
+        <div class="bg-gray-900 shadow-lg rounded-lg">
+        <img src="sy.jfif" alt="" class="w-full">
+        <h3 class="text-white text-center text-2xl pt-3">Project</h3>
+        <p class="text-2xl text-white text-center">this is a paragraph fgndjerc</p>
+    </div>
+    </div>
+</section>
+</body>
+<script>
+    let btn= document.getElementById('manu-btn')
+    let mBtn= document.getElementById('mobile')
+    btn.addEventListener('click',()=>{
+        mBtn.classList.toggle('hidden')
+    })
+</script>
+
+</html>
